@@ -1,0 +1,22 @@
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+body{
+    background-color: black
+}
+
+.conteiner-buscar input{
+    width: 85%;
+}
+.conteiner-galeria{
+    display: column;
+    column-count: 6;
+}
+
+.foto{
+    width: 100%;
+    margin-bottom: 16px;
+}
