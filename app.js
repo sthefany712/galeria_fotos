@@ -24,7 +24,8 @@ async function preencherGaleria(){
     const raca = document.getElementById('raca').value
     const urlFotos = await getUrlFotos(raca)
     
-    const fotos = urlFotos.map(criarFoto)
+    const fotos = urlFotos.map(criarFoto)  // O método map() cria um novo array com os resultados da aplicação de uma função em cada elemento, sem modificar o original
+    //Usado em metódos ARRAY
 
     galeria.replaceChildren(...fotos)
 
